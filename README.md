@@ -5,6 +5,10 @@
 ```bash
 git clone --recurse-submodules https://github.com/The5thsPledger/Mods.git
 ```
+## Atualizar
+```bash
+git pull --recurse-submodules
+```
 # Adicionar novos mods ao repo
 ```bash
 git submodule add URL PASTA
